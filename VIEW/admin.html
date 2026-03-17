@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/db1bef8b03.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>LOGIN</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      /* VIDEO BACKGROUND */
+
+      .video-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+      }
+
+      /* DARK OVERLAY */
+
+      body::after {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: -1;
+      }
+
+      /* CENTER LOGIN */
+
+      .box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      /* LOGIN CARD */
+
+      fieldset {
+        width: 420px;
+        padding: 50px;
+        border-radius: 20px;
+        border: none;
+
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        color: white;
+      }
+
+      /* TITLE */
+
+      h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        letter-spacing: 2px;
+      }
+
+      /* INPUT GROUP */
+
+      .email,
+      .pass {
+        margin-bottom: 20px;
+        font-size: 15px;
+      }
+
+      /* INPUT */
+
+      input {
+        width: 100%;
+        height: 40px;
+        border: none;
+        border-radius: 10px;
+        padding-left: 12px;
+        margin-top: 8px;
+        outline: none;
+
+        background: rgba(255, 255, 255, 0.8);
+        transition: 0.3s;
+      }
+
+      /* INPUT FOCUS */
+
+      input:focus {
+        background: white;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+      }
+
+      /* PASSWORD ICON */
+
+      i {
+        position: absolute;
+        right: calc(50% - 150px);
+        margin-top: 40px;
+        cursor: pointer;
+        color: #333;
+      }
+
+      /* BUTTON */
+
+      button {
+        width: 130px;
+        height: 40px;
+        border: none;
+        border-radius: 25px;
+        margin-right: 10px;
+        cursor: pointer;
+
+        font-size: 14px;
+        font-weight: bold;
+
+        transition: 0.3s;
+      }
+
+      /* SAVE BUTTON */
+
+      button[type="submit"] {
+        background: #4e8cff;
+        color: white;
+      }
+
+      /* CLEAR BUTTON */
+
+      button[type="reset"] {
+        background: #ff5c5c;
+        color: white;
+      }
+
+      /* BUTTON HOVER */
+
+      button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      /* LINK INSIDE BUTTON */
+
+      button a {
+        color: white;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <video
+      autoplay
+      muted
+      loop
+      class="video-bg"
+      src="4k Video  Technology Looped Background  No Copyright Loop Background Video.mp4"
+    ></video>
+    <div class="box">
+      <form action="final.html" onsubmit="return false;">
+        <fieldset>
+          <legend align="center"></legend>
+          <h1>LOGIN</h1>
+          <br />
+          <div class="email">
+            Email :
+            <input type="text" id="Username" placeholder="  Username" />
+          </div>
+          <br />
+          <i
+            id="toggle"
+            onclick="ChangeIcon()"
+            class="fa-solid fa-eye-slash"
+          ></i>
+          <div class="pass">
+            Password :
+            <input type="password" id="Password" placeholder="  Password" />
+          </div>
+          <br />
+          <button onclick="Login()" type="submit">
+            <a href="final.html">SAVE</a>
+          </button>
+          <button type="reset">CLEAR</button>
+          <br /><br />
+
+          <!-- <button type="button"><a href="register.html">REGISTER</a></button><br>
+          <p style="font-size: 1.1vw;font-family: sans-serif;">
+            <a href="register.html">Don't have Accound Please Register.</a>
+          </p> -->
+        </fieldset>
+      </form>
+    </div>
+  </body>
+  <script src="../JS/final.js"></script>
+</html>
